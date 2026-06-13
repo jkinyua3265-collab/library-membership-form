@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership Form</title>
+</head>
+<body>
+<hr>    
+    <h1 style="font-size: 60px;">JOHNSON WANJIKU</h1>
+    <h2 style="font-size: 40px;">DIT-01-0047/2025</h2>
+<hr>
+
+  <h2>Library Membership Form</h2>
+  <form>
+    <label for="fName">Full Name:</label><br>
+    <input type="text" id="fName" name="fName" placeholder="Enter your name" required><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+
+    <input type="radio" id="student" name="membership" value="student">
+    <label for="student">Student</label><br>
+
+    <input type="radio" id="staff" name="membership" value="staff">
+    <label for="staff">Staff</label><br><br>
+
+    <input type="radio" id="Public" name="membership" value="public">
+    <label for="Public">Public</label><br><br>
+
+    <input type="checkbox" id="Fiction" name="Genres" value="Fiction">
+    <label for="Fiction">Fiction</label><br>
+
+    <input type="checkbox" id="Science" name="Genres" value="Science">
+    <label for="Science">Science</label><br><br>
+
+    <input type="checkbox" id="History" name="Genres" value="History">
+    <label for="History">History</label><br><br>
+
+    <label for="country">Country</label>
+            <div class="select-wrap">
+              <select id="country" name="country">
+                <option value="" disabled selected>Select your country</option>
+                <option>Kenya</option>
+                <option>Uganda</option>
+                <option>Tanzania</option>
+                <option>Rwanda</option>
+                <option>Ethiopia</option>
+                <option>Nigeria</option>
+                <option>Ghana</option>
+                <option>South Africa</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>India</option>
+                <option>Other</option>
+              </select>
+    <input type="submit" value="Submit">
+  </form>
+
+</body>
+</html>
