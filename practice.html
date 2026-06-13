@@ -6,11 +6,6 @@
     <title>Library Membership Form</title>
 </head>
 <body>
-<hr>    
-    <h1 style="font-size: 60px;">JOHNSON WANJIKU</h1>
-    <h2 style="font-size: 40px;">DIT-01-0047/2025</h2>
-<hr>
-
   <h2>Library Membership Form</h2>
   <form>
     <label for="fName">Full Name:</label><br>
@@ -23,7 +18,7 @@
     <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
 
     <input type="radio" id="student" name="membership" value="student">
-    <label for="student">Student</label><br>
+    <label for="student">Student</label><br><br>
 
     <input type="radio" id="staff" name="membership" value="staff">
     <label for="staff">Staff</label><br><br>
@@ -32,7 +27,7 @@
     <label for="Public">Public</label><br><br>
 
     <input type="checkbox" id="Fiction" name="Genres" value="Fiction">
-    <label for="Fiction">Fiction</label><br>
+    <label for="Fiction">Fiction</label><br><br>
 
     <input type="checkbox" id="Science" name="Genres" value="Science">
     <label for="Science">Science</label><br><br>
@@ -41,22 +36,15 @@
     <label for="History">History</label><br><br>
 
     <label for="country">Country</label>
-            <div class="select-wrap">
-              <select id="country" name="country">
-                <option value="" disabled selected>Select your country</option>
-                <option>Kenya</option>
-                <option>Uganda</option>
-                <option>Tanzania</option>
-                <option>Rwanda</option>
-                <option>Ethiopia</option>
-                <option>Nigeria</option>
-                <option>Ghana</option>
-                <option>South Africa</option>
-                <option>United Kingdom</option>
-                <option>United States</option>
-                <option>India</option>
-                <option>Other</option>
-              </select>
+    <select id="country" name="country">
+                <option value="Kenya">Kenya</option>
+                <option value="Uganda">Uganda</option>
+                <option value="Tanzania">Tanzania</option>
+                <option value="Rwanda">Rwanda</option>
+                <option value="Ethiopia">Ethiopia</option>
+                </select>
+    <br><br>
+
     <input type="submit" value="Submit">
   </form>
 
